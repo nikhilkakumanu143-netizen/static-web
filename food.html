@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fish Food, Bird Food, Pedigree & Purepet Pet Nutrition, and Daily Feeding Guide at Kumar Aquariums, Brodipet, Guntur.">
+  <title>Fish Food, Bird Food &amp; Feeding Guide — Kumar Aquariums | Brodipet, Guntur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="main-header-bar">
+      <div class="container nav-container">
+        <a href="index.html" class="brand" aria-label="Kumar Aquariums Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-5 10-5 10 5 10 5-3.5 5-10 5-10-5-10-5z"></path>
+              <circle cx="15" cy="12" r="1.5"></circle>
+              <path d="M5 9l-3-2v10l3-2"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-shop="name">Kumar Aquariums</span>
+            <span class="brand-tagline" data-shop="tagline">Brodipet, Guntur</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="items.html" class="nav-link">Items</a>
+          <a href="food.html" class="nav-link active" aria-current="page">Food</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div id="authLoggedOutNav" class="auth-nav-group">
+            <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+          </div>
+
+          <div id="authLoggedInNav" class="auth-nav-group" hidden>
+            <span class="user-greeting">Hi, <strong id="navUserName">Customer</strong></span>
+            <button type="button" id="myTransactionsBtn" class="icon-action-btn bookings-trigger-btn" aria-haspopup="dialog" aria-label="My Transactions">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <path d="M3 6h18"></path>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+              <span>My Transactions</span>
+              <span class="coral-badge" data-txn-badge hidden>0</span>
+            </button>
+            <button type="button" id="logoutBtn" class="btn btn-danger-outline btn-sm">Logout</button>
+          </div>
+
+          <button
+            type="button"
+            id="hamburgerBtn"
+            class="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <nav class="container mobile-nav-list" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="services.html" class="mobile-nav-link">Services</a>
+        <a href="items.html" class="mobile-nav-link">Items</a>
+        <a href="food.html" class="mobile-nav-link active" aria-current="page">Food</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <div id="mobileLoggedOutNav" class="mobile-auth-group">
+          <a href="login.html" class="btn btn-primary btn-block">Login</a>
+        </div>
+        <div id="mobileLoggedInNav" class="mobile-auth-group" hidden>
+          <span class="mobile-user-label">Signed in as <strong id="mobileUserName">Customer</strong></span>
+          <button type="button" class="btn btn-outline btn-block bookings-trigger-btn">
+            My Transactions
+            <span class="coral-badge" data-txn-badge hidden>0</span>
+          </button>
+          <button type="button" id="mobileLogoutBtn" class="btn btn-danger-outline btn-block">Logout</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" style="padding-top: 3.75rem;">
+      <div class="container">
+        <span class="eyebrow-badge">Kumar Aquariums &bull; Brodipet, Guntur</span>
+        <h1>Fish Food, Bird Food &amp; Pet Nutrition</h1>
+        <p class="page-banner-lead">
+          Fresh sealed packs of Arowana sticks, Koi spirulina, Betta pellets, Kangni millet, Pedigree &amp; Purepet packs, and water care bottles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Unified Full-Width Stacked Food Layout -->
+    <section class="section" aria-labelledby="food-split-heading">
+      <div class="container">
+        <h2 id="food-split-heading" class="sr-only">Fish Food and Bird Food</h2>
+        <div class="food-unified-card">
+          <!-- Top Full-Width Part: Fish & Turtle Food -->
+          <div>
+            <div class="row-header">
+              <h3>Fish &amp; Turtle Food</h3>
+              <a href="#feeding-guide-heading" class="row-scroll-btn" aria-label="Jump to Fish Feeding Guide">&rarr;</a>
+            </div>
+            <div id="rowFoodFish" class="food-grid-4">
+              <article class="pet-card pet-card-clickable" data-pet-id="taiyo-discovery-turtle-food" data-pet-category-label="Turtle Food" data-pet-name="Taiyo & Discovery Spirulina Turtle Food" data-pet-breed="Calcium & Spirulina Sticks" data-pet-age="Sealed Tub" data-pet-price="320" data-pet-vaccination="Fresh Batch Sealed Stock" data-pet-guarantee="Authentic Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jgeogezaoo.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jgeogezaoo.jpg" alt="Taiyo & Discovery Spirulina Turtle Food" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Taiyo &amp; Discovery Spirulina Turtle Food</h4><span class="price-tag">₹320</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="aini-arowana-sticks" data-pet-category-label="Fish Food" data-pet-name="Aini Fish Food & Floating Carnivore Sticks" data-pet-breed="High-Protein Daily Floating Sticks" data-pet-age="250g Sealed Pack" data-pet-price="480" data-pet-vaccination="Fresh Batch Sealed Stock" data-pet-guarantee="Authentic Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jghw8sfxql.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jghw8sfxql.jpg" alt="Aini Fish Food & Floating Carnivore Sticks" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Aini Fish Food &amp; Floating Carnivore Sticks</h4><span class="price-tag">₹480</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="koi-spirulina-pellets" data-pet-category-label="Fish Food" data-pet-name="Koi Pond Spirulina Pellets (1 kg)" data-pet-breed="Floating Pond Nutrition" data-pet-age="1 kg Pack" data-pet-price="480" data-pet-vaccination="Clean Water Formula" data-pet-guarantee="Fresh Batch Verified" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-p8zm09p19v.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-p8zm09p19v.jpg" alt="Koi Pond Spirulina Pellets (1 kg)" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Koi Pond Spirulina Pellets (1 kg)</h4><span class="price-tag">₹480</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="betta-bio-gold" data-pet-category-label="Fish Food" data-pet-name="Betta Bio-Gold Micro Pellets" data-pet-breed="Daily Floating Betta Pellets" data-pet-age="20g Pack" data-pet-price="180" data-pet-vaccination="Authentic Sealed Pack" data-pet-guarantee="Fresh Batch Verified" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-1ZUuKnMNtOE2uDx.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-1ZUuKnMNtOE2uDx.jpg" alt="Betta Bio-Gold Micro Pellets" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Betta Bio-Gold Micro Pellets</h4><span class="price-tag">₹180</span></div></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="food-row-divider" aria-hidden="true"></div>
+
+          <!-- Bottom Full-Width Part: Birds & Pet Food -->
+          <div>
+            <div class="row-header">
+              <h3>Birds &amp; Pet Food</h3>
+              <a href="#feeding-guide-heading" class="row-scroll-btn" aria-label="Jump to Bird & Pet Feeding Guide">&rarr;</a>
+            </div>
+            <div id="rowFoodBirds" class="food-grid-4">
+              <article class="pet-card pet-card-clickable" data-pet-id="purepet-pedigree-drools" data-pet-category-label="Pet Food" data-pet-name="Purepet, Pedigree & Drools Nutrition Packs" data-pet-breed="Balanced Kibble for Dogs & Puppies" data-pet-age="1.2 kg Sealed Pack" data-pet-price="340" data-pet-vaccination="100% Authentic Sealed Pack" data-pet-guarantee="Expiry & Freshness Verified" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp" alt="Purepet, Pedigree & Drools Nutrition Packs" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Purepet, Pedigree &amp; Drools Nutrition Packs</h4><span class="price-tag">₹340</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="meo-kitty-yums" data-pet-category-label="Cat Food" data-pet-name="Me-O & Kitty Yums Ocean Fish Food" data-pet-breed="Taurine & Omega-Rich Cat Food" data-pet-age="1.1 kg Pack" data-pet-price="290" data-pet-vaccination="100% Authentic Sealed Pack" data-pet-guarantee="Fresh Brodipet Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp" alt="Me-O & Kitty Yums Ocean Fish Food" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Me-O &amp; Kitty Yums Ocean Fish Food</h4><span class="price-tag">₹290</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="kangni-millet-1kg" data-pet-category-label="Bird Food" data-pet-name="Kangni / Foxtail Millet Bird Seed Mix (1 kg)" data-pet-breed="Dust-Free Cleaned Millet" data-pet-age="1 kg Pack" data-pet-price="180" data-pet-vaccination="Sun-Cleaned & Fresh" data-pet-guarantee="Ideal for Budgies & Love Birds" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-l881kj7eck.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-l881kj7eck.jpg" alt="Kangni / Foxtail Millet Bird Seed Mix (1 kg)" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Kangni / Foxtail Millet Bird Seed Mix (1 kg)</h4><span class="price-tag">₹180</span></div></div>
+              </article>
+
+              <article class="pet-card pet-card-clickable" data-pet-id="lovebird-sunflower-mix" data-pet-category-label="Bird Food" data-pet-name="Cockatiel & Lovebird Sunflower Seed Mix" data-pet-breed="Striped Sunflower + Safflower + Oats" data-pet-age="1 kg Pack" data-pet-price="260" data-pet-vaccination="Cleaned & Nutrient-Rich" data-pet-guarantee="Fresh Brodipet Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-7nleg085zj.jpg">
+                <div class="pet-card-media"><img src="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-7nleg085zj.jpg" alt="Cockatiel & Lovebird Sunflower Seed Mix" loading="lazy"></div>
+                <div class="pet-card-body"><div class="pet-card-top"><h4>Cockatiel &amp; Lovebird Sunflower Seed Mix</h4><span class="price-tag">₹260</span></div></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fish & Bird Feeding Guide Table -->
+    <section class="section section-tinted" aria-labelledby="feeding-guide-heading">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker">Daily Nutrition Chart</span>
+          <h2 id="feeding-guide-heading">Fish &amp; Bird Feeding Guide</h2>
+          <p class="section-subtitle">
+            Match your fish or bird variety to its recommended daily food and click <strong>Buy Food</strong> for instant checkout.
+          </p>
+        </div>
+
+        <div class="feeding-table-wrap">
+          <table class="feeding-table">
+            <thead>
+              <tr>
+                <th>Variety</th>
+                <th>Recommended Food</th>
+                <th>Daily Frequency</th>
+                <th>Quick Order</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Red-Eared Slider Turtles</strong></td>
+                <td>Taiyo &amp; Discovery Spirulina Turtle Food (₹320)</td>
+                <td>1–2 times daily (calcium sticks)</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="taiyo-discovery-turtle-food" data-pet-category-label="Turtle Food" data-pet-name="Taiyo & Discovery Spirulina Turtle Food" data-pet-breed="Calcium & Spirulina Sticks" data-pet-age="Sealed Tub" data-pet-price="320" data-pet-vaccination="Fresh Batch Sealed Stock" data-pet-guarantee="Authentic Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jgeogezaoo.jpg">Buy Food</button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Arowana &amp; Flowerhorn</strong></td>
+                <td>Aini Fish Food &amp; Floating Carnivore Sticks (₹480)</td>
+                <td>1–2 times daily (4–6 sticks)</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="aini-arowana-sticks" data-pet-category-label="Fish Food" data-pet-name="Aini Fish Food & Floating Carnivore Sticks" data-pet-breed="High-Protein Daily Floating Sticks" data-pet-age="250g Sealed Pack" data-pet-price="480" data-pet-vaccination="Fresh Batch Sealed Stock" data-pet-guarantee="Authentic Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-jghw8sfxql.jpg">Buy Food</button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Siamese Halfmoon Betta</strong></td>
+                <td>Betta Bio-Gold Micro Pellets (₹180)</td>
+                <td>2 times daily (3–4 pellets)</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="betta-bio-gold" data-pet-category-label="Fish Food" data-pet-name="Betta Bio-Gold Micro Pellets" data-pet-breed="Daily Floating Betta Pellets" data-pet-age="20g Pack" data-pet-price="180" data-pet-vaccination="Authentic Sealed Pack" data-pet-guarantee="Fresh Batch Verified" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-1ZUuKnMNtOE2uDx.jpg">Buy Food</button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Dogs &amp; Puppies</strong></td>
+                <td>Purepet, Pedigree &amp; Drools Nutrition Packs (₹340)</td>
+                <td>2 measured meals daily by weight</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="purepet-pedigree-drools" data-pet-category-label="Pet Food" data-pet-name="Purepet, Pedigree & Drools Nutrition Packs" data-pet-breed="Balanced Kibble for Dogs & Puppies" data-pet-age="1.2 kg Sealed Pack" data-pet-price="340" data-pet-vaccination="100% Authentic Sealed Pack" data-pet-guarantee="Expiry & Freshness Verified" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp">Buy Food</button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Cats &amp; Kittens</strong></td>
+                <td>Me-O &amp; Kitty Yums Ocean Fish Food (₹290)</td>
+                <td>2–3 small meals daily + fresh water</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="meo-kitty-yums" data-pet-category-label="Cat Food" data-pet-name="Me-O & Kitty Yums Ocean Fish Food" data-pet-breed="Taurine & Omega-Rich Cat Food" data-pet-age="1.1 kg Pack" data-pet-price="290" data-pet-vaccination="100% Authentic Sealed Pack" data-pet-guarantee="Fresh Brodipet Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-ijz4dakqmf.webp">Buy Food</button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Love Birds &amp; Cockatiels</strong></td>
+                <td>Cockatiel &amp; Lovebird Sunflower Seed Mix (₹260)</td>
+                <td>2 tbsp per bird daily + Kangni millet</td>
+                <td>
+                  <button type="button" class="btn btn-coral btn-sm pet-card-clickable" data-pet-id="lovebird-sunflower-mix" data-pet-category-label="Bird Food" data-pet-name="Cockatiel & Lovebird Sunflower Seed Mix" data-pet-breed="Striped Sunflower + Safflower + Oats" data-pet-age="1 kg Pack" data-pet-price="260" data-pet-vaccination="Cleaned & Nutrient-Rich" data-pet-guarantee="Fresh Brodipet Store Stock" data-pet-image="assets/kumar-aquariums-brodipet-guntur-aquarium-fish-dealers-7nleg085zj.jpg">Buy Food</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Checkout Modal -->
+  <div id="petCheckoutModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="checkoutFormView">
+        <div class="modal-header">
+          <span class="section-kicker">Kumar Aquariums Checkout</span>
+          <h2 id="checkoutModalTitle">Food &amp; Nutrition Checkout</h2>
+        </div>
+        <div class="checkout-pet-hero">
+          <img id="checkoutPetImg" src="" alt="Selected food item">
+          <div class="checkout-pet-info">
+            <span id="checkoutPetCategory" class="category-pill category-pill-inline">Food</span>
+            <h3 id="checkoutPetName">Item Name</h3>
+            <p id="checkoutPetBreedAge" class="checkout-breed-line"></p>
+            <div class="checkout-badges-list">
+              <div class="checkout-detail-row">
+                <strong>Condition / Stock:</strong>
+                <span id="checkoutPetVaccination"></span>
+              </div>
+              <div class="checkout-detail-row">
+                <strong>Store Assurance:</strong>
+                <span id="checkoutPetGuarantee"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form id="petCheckoutForm" class="styled-form" novalidate>
+          <div class="checkout-section-block">
+            <span class="checkout-block-title">1. Choose Transaction Option</span>
+            <div class="option-cards-grid">
+              <label class="option-card is-selected">
+                <input type="radio" name="checkoutOption" value="full" checked>
+                <div>
+                  <strong>Full Purchase Payment</strong>
+                  <span>Complete payment &amp; Brodipet pickup</span>
+                </div>
+                <span id="fullOptionPrice" class="option-price">₹0</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="checkoutOption" value="deposit">
+                <div>
+                  <strong>Brodipet Store Hold Deposit</strong>
+                  <span>24-hour refundable store hold</span>
+                </div>
+                <span class="option-price">₹500</span>
+              </label>
+            </div>
+          </div>
+          <div class="checkout-section-block">
+            <span class="checkout-block-title">2. Select Payment Method</span>
+            <div class="payment-method-pills">
+              <label class="payment-pill is-selected">
+                <input type="radio" name="paymentMethod" value="UPI ID / QR" checked>
+                <span>UPI ID / QR</span>
+              </label>
+              <label class="payment-pill">
+                <input type="radio" name="paymentMethod" value="Credit / Debit Card">
+                <span>Credit / Debit Card</span>
+              </label>
+              <label class="payment-pill">
+                <input type="radio" name="paymentMethod" value="Net Banking">
+                <span>Net Banking</span>
+              </label>
+            </div>
+            <div id="upiInputWrap" class="payment-subpanel">
+              <div class="form-group">
+                <label for="upiIdInput">UPI ID (Optional for QR Scan)</label>
+                <input type="text" id="upiIdInput" placeholder="e.g. srinivas@okaxis">
+              </div>
+            </div>
+            <div id="cardInputWrap" class="payment-subpanel" hidden>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cardHolderInput">Cardholder Name</label>
+                  <input type="text" id="cardHolderInput" placeholder="Name on card">
+                </div>
+                <div class="form-group">
+                  <label for="cardLast4Input">Card Number (Last 4 Digits)</label>
+                  <input type="text" id="cardLast4Input" maxlength="4" placeholder="e.g. 4242">
+                </div>
+              </div>
+            </div>
+            <div id="netBankingWrap" class="payment-subpanel" hidden>
+              <div class="form-group">
+                <label for="bankSelect">Select Bank</label>
+                <select id="bankSelect">
+                  <option value="State Bank of India (SBI)">State Bank of India (SBI)</option>
+                  <option value="HDFC Bank">HDFC Bank</option>
+                  <option value="ICICI Bank">ICICI Bank</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="checkout-total-bar">
+            <div>
+              <span>Total Payable Today</span>
+              <strong id="checkoutPayableAmount">₹0</strong>
+            </div>
+            <button type="submit" id="payConfirmBtn" class="btn btn-coral btn-lg">Pay &amp; Confirm</button>
+          </div>
+        </form>
+      </div>
+      <div id="paymentReceiptView" class="receipt-view" hidden>
+        <div class="receipt-status-banner">
+          <div class="alert-icon" aria-hidden="true">✓</div>
+          <div>
+            <span class="section-kicker">Payment Receipt</span>
+            <h3>Transaction Completed!</h3>
+          </div>
+        </div>
+        <div id="receiptCard" class="receipt-card">
+          <div class="receipt-shop-head">
+            <strong data-shop="name">Kumar Aquariums</strong>
+            <span data-shop="addressLine">6/14 St, beside DCB Bank, Brodipet, Guntur, Andhra Pradesh 522002</span>
+          </div>
+          <dl id="receiptDetails" class="summary-details"></dl>
+        </div>
+        <div class="confirmation-actions">
+          <button type="button" id="printReceiptBtn" class="btn btn-primary">Print / Save PDF</button>
+          <button type="button" id="downloadReceiptBtn" class="btn btn-outline">Download Receipt</button>
+          <button type="button" id="receiptViewTxnsBtn" class="btn btn-coral">My Transactions</button>
+          <button type="button" id="receiptDoneBtn" class="btn btn-outline">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="transactionsDrawerBackdrop" class="drawer-backdrop" hidden>
+    <aside id="transactionsDrawer" class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="transactionsDrawerTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">Customer Portal</span>
+          <h2 id="transactionsDrawerTitle">My Transactions</h2>
+        </div>
+        <button type="button" id="transactionsCloseBtn" class="modal-close drawer-close" aria-label="Close transactions drawer">&times;</button>
+      </div>
+      <div id="transactionsList" class="drawer-body"></div>
+      <div id="transactionsEmpty" class="drawer-empty" hidden>
+        <p>You have no completed aquarium, bird, pond, cage, or food orders yet.</p>
+        <div class="drawer-empty-actions">
+          <a href="items.html" class="btn btn-primary btn-sm">Browse Items</a>
+          <a href="food.html" class="btn btn-outline btn-sm">Browse Food</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-5 10-5 10 5 10 5-3.5 5-10 5-10-5-10-5z"></path>
+              <circle cx="15" cy="12" r="1.5"></circle>
+              <path d="M5 9l-3-2v10l3-2"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-shop="name">Kumar Aquariums</span>
+            <span class="brand-tagline" data-shop="tagline">Brodipet, Guntur</span>
+          </span>
+        </a>
+        <p>Pet store featuring a wide range of ornamental fish, custom tanks, ponds, and exotic bird varieties in Brodipet, Guntur.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="about.html">About &amp; Map</a></li>
+          <li><a href="login.html">Customer Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Store Hours</h3>
+        <ul class="footer-hours">
+          <li><span>Open Daily</span><span>10:30 AM – 8:30 PM</span></li>
+          <li class="emergency-hours"><span>Phone / WhatsApp</span><span>099635 44000 / 099515 44000</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <address class="footer-contact">
+          <p data-shop="addressHtml">6/14 St, beside DCB Bank, Opp. Mahalaxmi Mini Function Hall, Main Road<br>Brodipet, Guntur, Andhra Pradesh 522002</p>
+          <p><a href="tel:+919963544000" data-shop="phonePrimaryLink">099635 44000</a></p>
+          <p><a href="mailto:care@kumaraquariumsguntur.in" data-shop="emailLink">care@kumaraquariumsguntur.in</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 <span data-shop="name">Kumar Aquariums</span>, Brodipet, Guntur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919963544000?text=Hello%20Kumar%20Aquariums%20Brodipet%2C%20Guntur!" class="whatsapp-fab" data-shop="whatsappLink" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.46-4.44 9.88-9.87 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or create a Kumar Aquariums customer account to reserve ornamental fish, custom glass tanks, ponds, exotic birds, cages, and food in Brodipet, Guntur.">
+  <title>Customer Login — Kumar Aquariums | Brodipet, Guntur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Exact Wireframe Top Navigation Bar -->
+  <header class="site-header">
+    <div class="main-header-bar">
+      <div class="container nav-container">
+        <a href="index.html#home" class="brand" aria-label="Kumar Aquariums Home">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-5 10-5 10 5 10 5-3.5 5-10 5-10-5-10-5z"></path>
+              <circle cx="15" cy="12" r="1.5"></circle>
+              <path d="M5 9l-3-2v10l3-2"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-shop="name">Kumar Aquariums</span>
+            <span class="brand-tagline" data-shop="tagline">Brodipet, Guntur</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="items.html" class="nav-link">Items</a>
+          <a href="food.html" class="nav-link">Food</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div id="authLoggedOutNav" class="auth-nav-group">
+            <a href="login.html" class="btn btn-primary btn-sm" aria-current="page">Login</a>
+          </div>
+
+          <div id="authLoggedInNav" class="auth-nav-group" hidden>
+            <span class="user-greeting">Hi, <strong id="navUserName">Customer</strong></span>
+            <button type="button" id="myTransactionsBtn" class="icon-action-btn bookings-trigger-btn" aria-haspopup="dialog" aria-label="My Transactions">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <path d="M3 6h18"></path>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+              <span>My Transactions</span>
+              <span class="coral-badge" data-txn-badge hidden>0</span>
+            </button>
+            <button type="button" id="logoutBtn" class="btn btn-danger-outline btn-sm">Logout</button>
+          </div>
+
+          <button
+            type="button"
+            id="hamburgerBtn"
+            class="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <nav class="container mobile-nav-list" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="services.html" class="mobile-nav-link">Services</a>
+        <a href="items.html" class="mobile-nav-link">Items</a>
+        <a href="food.html" class="mobile-nav-link">Food</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <div id="mobileLoggedOutNav" class="mobile-auth-group">
+          <a href="login.html" class="btn btn-primary btn-block">Login</a>
+        </div>
+        <div id="mobileLoggedInNav" class="mobile-auth-group" hidden>
+          <span class="mobile-user-label">Signed in as <strong id="mobileUserName">Customer</strong></span>
+          <button type="button" class="btn btn-outline btn-block bookings-trigger-btn">
+            My Transactions
+            <span class="coral-badge" data-txn-badge hidden>0</span>
+          </button>
+          <button type="button" id="mobileLogoutBtn" class="btn btn-danger-outline btn-block">Logout</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="auth-page-main">
+    <section class="section">
+      <div class="container auth-layout">
+        <div class="auth-intro">
+          <span class="eyebrow-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Customer Portal &bull; Guntur
+          </span>
+          <h1>Sign In to Adopt, Reserve &amp; Track Care.</h1>
+          <p class="hero-lead">
+            Your Kumar Aquariums account unlocks instant ornamental fish, bird, pond, cage, and food reservations, transparent online payments, and downloadable KA-TXN receipts.
+          </p>
+
+          <div class="booking-perks">
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">🐠</span>
+              <div>
+                <strong>₹500 Brodipet Store Hold Deposit</strong>
+                <span>Reserve any fish, bird, tank, or pond with a refundable ₹500 hold or pay in full.</span>
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">🧾</span>
+              <div>
+                <strong>Instant Printable Receipts</strong>
+                <span>Every purchase and store hold is saved under My Transactions.</span>
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon" aria-hidden="true">🔒</span>
+              <div>
+                <strong>Secured by Firebase Authentication</strong>
+                <span>Sign in effortlessly with Google or email &amp; password.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div id="firebaseSetupBanner" class="auth-alert auth-alert-warning" role="status" hidden>
+            <strong>Firebase keys needed:</strong> Paste your Firebase Web App credentials in <code>firebase-config.js</code> to enable live sign-in and Google authentication.
+          </div>
+
+          <div id="pendingPetNotice" class="auth-alert auth-alert-info" role="status" hidden>
+            Sign in or create an account to continue viewing and reserving <strong id="pendingPetLabel">your selected pet</strong>.
+          </div>
+
+          <div id="alreadySignedInCard" class="auth-signedin-card" hidden>
+            <span class="section-kicker">Active Session</span>
+            <h2>Welcome back, <span id="signedInCardName">Customer</span>!</h2>
+            <p id="signedInCardEmail"></p>
+            <div class="confirmation-actions">
+              <a href="pets.html" class="btn btn-primary">Browse Pets</a>
+              <button type="button" class="btn btn-outline bookings-trigger-btn">My Transactions</button>
+              <button type="button" id="cardLogoutBtn" class="btn btn-danger-outline">Logout</button>
+            </div>
+          </div>
+
+          <div id="authFormsWrap">
+            <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+              <button
+                type="button"
+                id="tabLogin"
+                class="auth-tab-btn active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="loginPanel"
+              >
+                Customer Login
+              </button>
+              <button
+                type="button"
+                id="tabRegister"
+                class="auth-tab-btn"
+                role="tab"
+                aria-selected="false"
+                aria-controls="registerPanel"
+              >
+                Create Account
+              </button>
+            </div>
+
+            <div id="authFeedback" class="auth-alert" role="alert" hidden></div>
+
+            <!-- Customer Login Form -->
+            <div id="loginPanel" role="tabpanel" aria-labelledby="tabLogin">
+              <form id="loginForm" class="styled-form" novalidate>
+                <div class="form-group">
+                  <label for="loginEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="loginEmail" name="loginEmail" autocomplete="email" placeholder="aarav@example.in" required>
+                  <span class="field-error" id="loginEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <div class="label-action-row">
+                    <label for="loginPassword">Password <span aria-hidden="true">*</span></label>
+                    <button type="button" id="forgotPasswordBtn" class="text-link-btn">Forgot Password?</button>
+                  </div>
+                  <input type="password" id="loginPassword" name="loginPassword" autocomplete="current-password" placeholder="Enter your password" required>
+                  <span class="field-error" id="loginPasswordError"></span>
+                </div>
+
+                <button type="submit" id="loginSubmitBtn" class="btn btn-primary btn-block btn-lg">Sign In</button>
+              </form>
+            </div>
+
+            <!-- Create Account Form -->
+            <div id="registerPanel" role="tabpanel" aria-labelledby="tabRegister" hidden>
+              <form id="registerForm" class="styled-form" novalidate>
+                <div class="form-group">
+                  <label for="regName">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="regName" name="regName" autocomplete="name" placeholder="e.g. Aarav Reddy" required>
+                  <span class="field-error" id="regNameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="regEmail">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="regEmail" name="regEmail" autocomplete="email" placeholder="aarav@example.in" required>
+                  <span class="field-error" id="regEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="regPassword">Password (min 6 characters) <span aria-hidden="true">*</span></label>
+                  <input type="password" id="regPassword" name="regPassword" autocomplete="new-password" placeholder="Create a secure password" required>
+                  <span class="field-error" id="regPasswordError"></span>
+                </div>
+
+                <button type="submit" id="registerSubmitBtn" class="btn btn-primary btn-block btn-lg">Create Account</button>
+              </form>
+            </div>
+
+            <div class="auth-divider"><span>or</span></div>
+
+            <button type="button" id="googleAuthBtn" class="btn btn-google btn-block btn-lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+              </svg>
+              Continue with Google
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- My Transactions Drawer -->
+  <div id="transactionsDrawerBackdrop" class="drawer-backdrop" hidden>
+    <aside id="transactionsDrawer" class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="transactionsDrawerTitle">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">Customer Portal</span>
+          <h2 id="transactionsDrawerTitle">My Transactions</h2>
+        </div>
+        <button type="button" id="transactionsCloseBtn" class="modal-close drawer-close" aria-label="Close transactions drawer">&times;</button>
+      </div>
+      <div id="transactionsList" class="drawer-body"></div>
+      <div id="transactionsEmpty" class="drawer-empty" hidden>
+        <p>You have no completed aquarium, bird, pond, cage, or food orders yet.</p>
+        <div class="drawer-empty-actions">
+          <a href="index.html#items" class="btn btn-primary btn-sm">Browse Items</a>
+          <a href="index.html#food" class="btn btn-outline btn-sm">Browse Food</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html#home" class="brand brand-light">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.5-5 10-5 10 5 10 5-3.5 5-10 5-10-5-10-5z"></path>
+              <circle cx="15" cy="12" r="1.5"></circle>
+              <path d="M5 9l-3-2v10l3-2"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" data-shop="name">Kumar Aquariums</span>
+            <span class="brand-tagline" data-shop="tagline">Brodipet, Guntur</span>
+          </span>
+        </a>
+        <p>
+          Pet store featuring a wide range of ornamental fish, custom tanks, ponds, and exotic bird varieties in Brodipet, Guntur.
+        </p>
+      </div>
+
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="about.html">About &amp; Map</a></li>
+          <li><a href="login.html">Customer Login</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Store Hours</h3>
+        <ul class="footer-hours">
+          <li><span>Mon – Sun</span><span>10:30 AM – 8:30 PM</span></li>
+          <li class="emergency-hours"><span>Phone / WhatsApp</span><span>099635 44000 / 099515 44000</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact Us</h3>
+        <address class="footer-contact">
+          <p data-shop="addressHtml">6/14 St, beside DCB Bank, Opp. Mahalaxmi Mini Function Hall, Main Road<br>Brodipet, Guntur, Andhra Pradesh 522002</p>
+          <p><a href="tel:+919963544000" data-shop="phonePrimaryLink">099635 44000</a></p>
+          <p><a href="mailto:care@kumaraquariumsguntur.in" data-shop="emailLink">care@kumaraquariumsguntur.in</a></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 <span data-shop="name">Kumar Aquariums</span>, Brodipet, Guntur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a
+    href="https://wa.me/919848072970?text=Hello%20Kumar%20Aquariums%20%26%20Pet%20Care%20Guntur!%20I%20would%20like%20to%20inquire%20about%20fish%2C%20custom%20aquariums%2C%20pets%2C%20or%20vet%20services."
+    class="whatsapp-fab"
+    data-shop="whatsappLink"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp with Kumar Aquariums"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.46-4.44 9.88-9.87 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
