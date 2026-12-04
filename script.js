@@ -1,5 +1,5 @@
 /**
- * Kumar Aquariums & Pet Care — Customer Portal & Interactive Behaviors (ES Module)
+ * Jorden Cox Aquarium Shop — Customer Portal & Interactive Behaviors (ES Module)
  * Firebase Auth gate, Pet Detail & Transaction Checkout, Clinic Payment,
  * My Transactions drawer (localStorage keyed by user.uid), and Supplies Cart.
  */
@@ -21,18 +21,18 @@ import { auth, isFirebaseConfigured } from "./firebase-config.js";
    Update any contact details below to update all pages & receipts automatically.
    ========================================================================== */
 export const SHOP_CONFIG = {
-  name: "Kumar Aquariums",
-  tagline: "Est. 1999 • Brodipet, Guntur",
-  addressLine: "6/14 St, beside DCB Bank, Opp. Mahalaxmi Mini Function Hall, Main Road, Brodipet, Guntur, Andhra Pradesh 522002",
-  addressHtml: "6/14 St, beside DCB Bank, Opp. Mahalaxmi Mini Function Hall, Main Road<br>Brodipet, Guntur, Andhra Pradesh 522002",
-  phonePrimary: "099635 44000",
-  phonePrimaryHref: "tel:+919963544000",
-  phoneSecondary: "099515 44000",
-  phoneSecondaryHref: "tel:+919951544000",
-  email: "care@kumaraquariumsguntur.in",
-  emailHref: "mailto:care@kumaraquariumsguntur.in",
-  whatsappNumber: "919963544000",
-  whatsappMessage: "Hello Kumar Aquariums (Brodipet, Guntur)! I would like to inquire about fish, birds, tanks, or food.",
+  name: "Jorden Cox Aquarium Shop",
+  tagline: "Lajpat Nagar, New Delhi",
+  addressLine: "Shop No. 14, Central Market Road, Lajpat Nagar II, New Delhi, Delhi 110024",
+  addressHtml: "Shop No. 14, Central Market Road, Lajpat Nagar II<br>New Delhi, Delhi 110024",
+  phonePrimary: "+91 63030 13833",
+  phonePrimaryHref: "tel:+916303013833",
+  phoneSecondary: "6303013833",
+  phoneSecondaryHref: "tel:+916303013833",
+  email: "care@jordencoxaquarium.com",
+  emailHref: "mailto:care@jordencoxaquarium.com",
+  whatsappNumber: "916303013833",
+  whatsappMessage: "Hello Jorden Cox Aquarium Shop (Lajpat Nagar, New Delhi)! I would like to inquire about fish, birds, tanks, or food.",
   reservationDepositINR: 500
 };
 
@@ -1027,7 +1027,7 @@ function initAppointmentForm() {
     } else {
       latestClinicTxn = null;
       summaryItems.push(["Consultation Fee", `${formatINR(fee)} (Pay at Clinic)`]);
-      summaryIntro.textContent = `We’ve reserved your visit for ${petName}, ${ownerName}. Payment of ${formatINR(fee)} can be settled at our Brodipet reception.`;
+      summaryIntro.textContent = `We’ve reserved your visit for ${petName}, ${ownerName}. Payment of ${formatINR(fee)} can be settled at our Lajpat Nagar reception.`;
       if (dlReceiptBtn) dlReceiptBtn.hidden = true;
       if (viewTxnsBtn) viewTxnsBtn.hidden = true;
     }
@@ -1519,7 +1519,7 @@ function initStoreTabsAndSupplies() {
       const totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
       const itemSummary = cart.map((i) => `${i.name} ×${i.qty}`).join(", ");
 
-      let txnInfoText = `Reservation for ${formatINR(totalAmount)} is ready for pickup on ${pickupDate} at our Brodipet store.`;
+      let txnInfoText = `Reservation for ${formatINR(totalAmount)} is ready for pickup on ${pickupDate} at our Lajpat Nagar store.`;
       if (currentUser) {
         const txn = createTransactionRecord({
           kind: "supply",
@@ -1639,7 +1639,7 @@ function initAquariumEstimator() {
       id: "custom-glass-tank",
       name: `${setupTitle} (${length}×${width}×${height}″)`,
       breed: `${volumeLiters}L Capacity${selectedAddons.length ? ` + ${selectedAddons.join(", ")}` : ""}`,
-      age: "Custom Built at Brodipet Workshop",
+      age: "Custom Built at Lajpat Nagar Workshop",
       categoryLabel: isPond ? "Custom Pond" : "Custom Tank",
       price: totalCost,
       vaccination: "48-Hour Hydrostatic Leak Test & Counter-Tested Add-Ons",
